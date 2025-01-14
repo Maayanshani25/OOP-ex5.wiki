@@ -1,10 +1,12 @@
 Welcome to the OOP-ex5 wiki!
+
 recomended packages to use:
 - java.utils
 - java.text
 - java.io
 - java.lang
 - java.util.function
+
 required:
 - java.util.regexp.Matcher
 - java.util.regexp.Pattern
