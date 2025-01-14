@@ -1,15 +1,15 @@
 Welcome to the OOP-ex5 wiki!
-- recomended packages to use:
-java.utils
-java.text
-java.io
-java.lang
-java.util.function
-- required:
-java.util.regexp.Matcher
-java.util.regexp.Pattern
+recomended packages to use:
+- java.utils
+- java.text
+- java.io
+- java.lang
+- java.util.function
+required:
+- java.util.regexp.Matcher
+- java.util.regexp.Pattern
 
-For every part, begin by resing 5.1 and 5.5 for general comments
+For every part, begin by reading 5.1 and 5.5 for general comments
 
 
 
