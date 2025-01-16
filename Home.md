@@ -20,7 +20,7 @@ For every part, begin by reading 5.1 and 5.5 for general comments
 |--------|-----------------------|-------------|----------|-------------|
 | 5.1    | File reader           | Rotem       |          | read the file, delete coments and spaces, return list of lines   |
 | general| Analizer              | Rotem       |          | run on the file and for each part send to the relevent parser            |
-| general| SymbolTable           | Rotem       |          | manage scopes, used in VariablesParser and MethodsParser (kep a list for any kink of vars and methods)
+| general| SymbolTable           | Rotem       |          | manage scopes, used in VariablesParser and MethodsParser (kep a list for any kink of vars and methods) - vector os scopes, for every scop, a dictionary (key - name, value - type)
 | general| SkopeManager          | Rotem       |          | responsible  for managing scopes validity
 | genearl| Validator             | Maayan      |          | checks specific constraints, send to the relevant parser
 | 5.2-5.4| Parser interfacr      | Maayan      |            | all the other parser implemets it
