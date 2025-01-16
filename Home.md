@@ -24,10 +24,12 @@ For every part, begin by reading 5.1 and 5.5 for general comments
 | 5.3    | Methods parser        | Rotem           |          | declaration, checking legal code in it, calling fron other methods - Implement Parser Interface         |
 | 5.4    | if & while parser     | Rotem            |          | Implement Parser Interface            |
 | general| Analizer              | Rotem            |          | run on the file and for each part send to the relevent parser            |
-| 6      | Exceptions            | Maayan & Rotem |          | in any class            |
 | general| SymbolTable           | Rotem             |          | manage scopes, used in VariablesParser and MethodsParser (kep a list for any kink of vars and methods)
 | genearl| Validator             |Rotem            |          | checks specific constraints, such as type
 | general| File reader           | Rotem            |          | responsible for reading the file
+| general| SkopeManager          |                |          | responsible  for managing scopes validity
+| 6      | Exceptions            | Maayan & Rotem |          | in any class            |
+
 
 
 
