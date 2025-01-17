@@ -17,6 +17,7 @@ GENERAL QUESTIONS:
 - witch class use only static methods? witch are objects?
 - what is the difference between Analayzer, Validator and Sjavac?
 - ScopeManeger methods
+- use enum for types?
 
 
 
