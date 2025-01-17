@@ -24,9 +24,9 @@ GENERAL QUESTIONS:
 | Number | Description           | Responsible | Progress | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
 | 5.1    | File reader           | Rotem       | Done         | Static methods only. read the file, delete comments line and spaces, return list of lines   |
-| general| Analizer              | Rotem       | In progress        | run on the file and for each part send to the relevent parser            |
+| general| Analizer              | Rotem       | We need to talk about it        | run on the file and for each part send to the relevent parser            |
 | general| SymbolTable           | Rotem       | Done         | manage scopes, initiliaed in Analyzer (keep a list for any kind of vars and methods in the whole code) - vector os scopes, for every scop, a dictionary (key - name, value - type); public methods: addScope, removeScope, addVarToScope, isVariableDeclared, getVarType. Throws SynbolTable exception if the var already exists in the scope or if there is a problem in the scopes
-| general| SkopeManager          | Rotem       |          | responsible  for managing scopes validity
+| general| SkopeManager          | Rotem       | Done         | responsible  for managing scopes validity. Being called from the Parsers or the Validator
 | genearl| Validator             | Maayan      |          | Static methods only? checks specific constraints, send to the relevant parser
 | 5.2-5.4| Parser interfacr      | Maayan      |            | Static methods only? all the other parser implemets it
 | 5.2    | Varibles parser (class)       |  Maayan           |          | declaration, assigning values, referring - Implement Parser Interface       |
