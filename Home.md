@@ -13,6 +13,10 @@ required:
 
 For every part, begin by reading 5.1 and 5.5 for general comments
 
+GENERAL QUESTIONS:
+- witch class use only static methods? witch are objects?
+- what is the difference between Analayzer, Validator and Sjavac?
+- ScopeManeger methods
 
 
 
