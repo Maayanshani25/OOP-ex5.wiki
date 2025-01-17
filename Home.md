@@ -18,12 +18,12 @@ For every part, begin by reading 5.1 and 5.5 for general comments
 
 | Number | Description           | Responsible | Progress | Notes       |
 |--------|-----------------------|-------------|----------|-------------|
-| 5.1    | File reader           | Rotem       | Done         | read the file, delete comments line and spaces, return list of lines   |
+| 5.1    | File reader           | Rotem       | Done         | Static methods only. read the file, delete comments line and spaces, return list of lines   |
 | general| Analizer              | Rotem       | In progress        | run on the file and for each part send to the relevent parser            |
 | general| SymbolTable           | Rotem       | Done         | manage scopes, initiliaed in Analyzer (keep a list for any kind of vars and methods in the whole code) - vector os scopes, for every scop, a dictionary (key - name, value - type); public methods: addScope, removeScope, addVarToScope, isVariableDeclared, getVarType. Throws SynbolTable exception if the var already exists in the scope or if there is a problem in the scopes
 | general| SkopeManager          | Rotem       |          | responsible  for managing scopes validity
 | genearl| Validator             | Maayan      |          | checks specific constraints, send to the relevant parser
-| 5.2-5.4| Parser interfacr      | Maayan      |            | all the other parser implemets it
+| 5.2-5.4| Parser interfacr      | Maayan      |            | Static methods only? all the other parser implemets it
 | 5.2    | Varibles parser (class)       |  Maayan           |          | declaration, assigning values, referring - Implement Parser Interface       |
 | 5.3    | Methods parser (class)        | Maayan           |          | declaration, checking legal code in it, calling fron other methods - Implement Parser Interface         |
 | 5.4    | if & while parser (class)    | Maayan    |          | Implement Parser Interface            |
