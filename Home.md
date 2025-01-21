@@ -28,11 +28,11 @@ GENERAL QUESTIONS:
 | general| SymbolTable              | Rotem       | Done     | manage scopes, initiliaed in Analyzer (keep a list for any kind of vars and methods in the whole code) - vector os scopes, for every scop, a dictionary (key - name, value - type); public methods: addScope, removeScope, addVarToScope, isVariableDeclared, getVarType. Throws SynbolTable exception if the var already exists in the scope or if there is a problem in the scopes
 | general| SkopeManager             | Rotem       | Done     | responsible  for managing scopes validity. Being called from the Parsers or the Validator
 | genearl| Validator                | Maayan      |          | Static methods only? checks specific constraints, send to the relevant parser
-| 5.2-5.4| Parser interfacr         | Maayan      |          | Static methods only? all the other parser implemets it
+| 5.2-5.4| Parser interfacr         | Maayan      | Done     | Static methods only? all the other parser implemets it
 | 5.2    | Varibles parser (class)  | Maayan      |          | declaration, assigning values, referring - Implement Parser Interface       |
-| 5.3    | Methods parser (class)   | Maayan      |          | declaration, checking legal code in it, calling fron other methods - Implement Parser Interface         |
-| 5.4    | if & while parser (class)| Maayan      |          | Implement Parser Interface            |
-| general| re-think the main SJavac after implement all Parser    | Rotem & Maayan    |          | Implement Parser Interface            |
+| 5.3    | Methods parser (class)   | Rotem       | in progress     | declaration, checking legal code in it, calling fron other methods - Implement Parser Interface         |
+| 5.4    | if & while parser (class)| Rotem       | Done     | Implement Parser Interface            |
+| general| re-think the main SJavac after implement all Parser    | Rotem & Maayan    |          |             |
 | 6      | Exceptions               | Rotem & Maayan |          | in any class            |
 
 
