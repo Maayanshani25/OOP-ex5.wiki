@@ -29,7 +29,8 @@ GENERAL QUESTIONS:
 | general| SkopeManager             | Rotem       | Done     | responsible  for managing scopes validity. Being called from the Parsers or the Validator
 | genearl| Validator                | Maayan      |          | Static methods only? checks specific constraints, send to the relevant parser
 | 5.2-5.4| Parser interfacr         | Maayan      | Done     | Static methods only? all the other parser implemets it
-| 5.2    | Varibles parser (class)  | Maayan      |          | declaration, assigning values, referring - Implement Parser Interface       |
+| 5.2    | Declaration parser (class)  | Maayan      |  Done        | declaration, referring - Implement Parser Interface       |
+| 5.2    | Assignment parser (class)  | Maayan      |  Done     | assigning values, referring - Implement Parser Interface       |
 | 5.3    | Methods parser (class)   | Rotem       | in progress     | declaration, checking legal code in it, calling fron other methods - Implement Parser Interface         |
 | 5.4    | if & while parser (class)| Rotem       | Done     | Implement Parser Interface            |
 | general| re-think the main SJavac after implement all Parser    | Rotem & Maayan    |          |             |
