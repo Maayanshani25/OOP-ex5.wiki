@@ -35,6 +35,8 @@ GENERAL QUESTIONS:
 | 5.4    | if & while parser (class)| Rotem       | Done     | Implement Parser Interface            |
 | general| re-think the main SJavac after implement all Parser    | Rotem & Maayan    |          |             |
 | 6      | Exceptions               | Rotem & Maayan |          | in any class            |
+|   ?    | Scopes                    | Rotem & Maayan |          | We need to know somehow in which method are we. The assignment can be only inside the method         | 
+
 
 
 
